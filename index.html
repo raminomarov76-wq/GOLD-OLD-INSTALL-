@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GOLD OLD — Язык программирования</title>
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+body {
+  min-height: 100vh;
+  background: radial-gradient(circle at top right, #2e2405, #0a0a0a 60%);
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+.card {
+  width: 100%;
+  max-width: 440px;
+  background: rgba(20, 20, 20, 0.9);
+  border: 1px solid rgba(255, 204, 0, 0.25);
+  border-radius: 24px;
+  padding: 32px 24px;
+  text-align: center;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.7), 0 0 30px rgba(255, 196, 0, 0.08);
+}
+.logo-box {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 20px;
+  border-radius: 24px;
+  overflow: hidden;
+  border: 2px solid #ffcc00;
+  box-shadow: 0 0 20px rgba(255, 204, 0, 0.3);
+  background: #0d0d0d;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.logo-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+h1 {
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  background: linear-gradient(180deg, #fff200 0%, #ff9900 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 8px;
+}
+.badge {
+  display: inline-block;
+  background: rgba(255, 204, 0, 0.15);
+  color: #ffd633;
+  border: 1px solid rgba(255, 204, 0, 0.35);
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+.desc {
+  color: #cccccc;
+  font-size: 15px;
+  line-height: 1.5;
+  margin-bottom: 24px;
+}
+.info-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+.info-item {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 204, 0, 0.15);
+  border-radius: 14px;
+  padding: 12px;
+}
+.info-label {
+  font-size: 12px;
+  color: #999999;
+  margin-bottom: 4px;
+}
+.info-value {
+  font-size: 15px;
+  font-weight: 700;
+  color: #ffdd33;
+}
+.download-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 16px 20px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #fff000 0%, #ffb700 50%, #ff8800 100%);
+  color: #111111;
+  font-size: 17px;
+  font-weight: 800;
+  text-decoration: none;
+  box-shadow: 0 8px 25px rgba(255, 183, 0, 0.35);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+.download-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(255, 183, 0, 0.5);
+}
+.download-btn:active {
+  transform: scale(0.97);
+}
+.steps {
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  text-align: left;
+  font-size: 13px;
+  color: #aaaaaa;
+  line-height: 1.6;
+}
+.steps strong {
+  color: #ffd633;
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="logo-box">
+      <img src="logo.png" alt="GOLD OLD" onerror="this.style.display='none'">
+    </div>
+    <h1>GOLD OLD</h1>
+    <div class="badge">Язык программирования</div>
+    <p class="desc">
+      Официальное мобильное приложение и среда разработки для языка программирования GOLD OLD. Пиши и запускай код прямо на своём Android-устройстве.
+    </p>
+    <div class="info-grid">
+      <div class="info-item">
+        <div class="info-label">Файл</div>
+        <div class="info-value">GOLD-OLD.apk</div>
+      </div>
+      <div class="info-item">
+        <div class="info-label">Размер</div>
+        <div class="info-value">8.36 МБ</div>
+      </div>
+    </div>
+    <a class="download-btn" href="GOLD-OLD.apk" download="GOLD-OLD.apk">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+        <polyline points="7 10 12 15 17 10"></polyline>
+        <line x1="12" y1="15" x2="12" y2="3"></line>
+      </svg>
+      Скачать APK
+    </a>
+    <div class="steps">
+      <strong>Как установить:</strong>
+      1. Нажмите жёлтую кнопку выше и дождитесь загрузки файла.<br>
+      2. Откройте скачанный <b>GOLD-OLD.apk</b> в шторке уведомлений или в «Загрузках».<br>
+      3. Разрешите установку из этого источника и нажмите «Установить».
+    </div>
+  </div>
+</body>
+</html>
