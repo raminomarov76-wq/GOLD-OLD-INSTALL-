@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>GOLD OLD v7.1 — Язык программирования</title>
+<title>GOLD OLD v11.0 — Язык программирования</title>
 <style>
 * {
   box-sizing: border-box;
@@ -154,6 +154,12 @@ h1 {
   color: #d4d4d4;
   line-height: 1.65;
 }
+.changelog li {
+  margin-bottom: 6px;
+}
+.changelog li:last-child {
+  margin-bottom: 0;
+}
 .changelog li::before {
   content: "◆ ";
   color: #ffcc00;
@@ -204,10 +210,10 @@ h1 {
     <h1>GOLD OLD</h1>
     <div class="badges">
       <span class="badge">Язык программирования</span>
-      <span class="badge badge-ver">Версия 7.1</span>
+      <span class="badge badge-ver">Версия 11.0</span>
     </div>
     <p class="desc">
-      Мобильная среда разработки и интерпретатор языка программирования GOLD OLD. Пиши, тестируй и запускай код прямо на своём Android-устройстве.
+      Мобильная среда разработки и интерпретатор языка программирования GOLD OLD. Пиши код, рисуй графику, создавай анимации и игры прямо на Android.
     </p>
     <div class="info-grid">
       <div class="info-item">
@@ -220,29 +226,30 @@ h1 {
       </div>
     </div>
 
-    <a class="download-btn" href="https://drive.google.com/file/d/1u6TxFCG4_Jq6GYyg9weQFGnJaGytdshz/view?usp=drivesdk" target="_blank" rel="noopener">
+    <a class="download-btn" href="https://drive.google.com/file/d/1rrcIvG0Gl1o7mov5W_Ti6wpd8dggpN5N/view?usp=drivesdk" target="_blank" rel="noopener">
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
         <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
         <polyline points="7 10 12 15 17 10"></polyline>
         <line x1="12" y1="15" x2="12" y2="3"></line>
       </svg>
-      Скачать APK (v7.1)
+      Скачать APK (v11.0)
     </a>
 
     <div class="section-box">
-      <div class="section-title">Что нового в v7.1:</div>
+      <div class="section-title">Новые модули в v11.0:</div>
       <ul class="changelog">
-        <li>Добавлены <b>плеккативные числа</b> (<code>|5</code>, <code>|5 и ИИ</code>)</li>
-        <li>Переприсваивание переменных (<code>x = 20</code>) и элементов массива (<code>arr[1] = 99</code>)</li>
-        <li>Управление циклами через <code>break</code> и <code>continue</code></li>
-        <li>Добавлена функция <code>Good To</code> и прокрутка верхней панели свайпом</li>
+        <li><code>draw</code> — холст: линии, фигуры, текст, кнопки, <code>show</code>, <code>hide</code>, <code>save</code>, <code>waitClick</code></li>
+        <li><code>pixel</code> — пиксельная графика: матричные спрайты <code>draw</code> и <code>emoji</code></li>
+        <li><code>animation</code> — плавная анимация: <code>move</code>, <code>pulse</code>, <code>shake</code>, <code>lerp</code>, <code>easeInOut</code>, <code>wait</code>, <code>raf</code></li>
+        <li><code>sound</code> — встроенный синтезатор: <code>beep</code>, <code>coin</code>, <code>boom</code>, <code>jump</code>, <code>play</code></li>
+        <li><code>crypto</code> — шифрование и хэши: <code>encode</code>, <code>decode</code>, <code>uuid</code>, <code>hash</code></li>
       </ul>
     </div>
 
     <div class="section-box" id="screenSection">
       <div class="section-title">Скриншот редактора:</div>
       <div class="screen-wrap">
-        <img src="v7.png" alt="Интерфейс GOLD OLD v7.1" onerror="document.getElementById('screenSection').style.display='none'">
+        <img src="v7.png" alt="Интерфейс GOLD OLD" onerror="document.getElementById('screenSection').style.display='none'">
       </div>
     </div>
 
@@ -250,7 +257,7 @@ h1 {
       <strong>Как установить и пользоваться:</strong>
       1. Нажмите жёлтую кнопку выше и скачайте <b>GOLD-OLD.apk</b>.<br>
       2. Разрешите установку из неизвестных источников и установите приложение.<br>
-      3. Чтобы импортировать файл <b>.gold</b> с телефона, нажмите на правый значок папки в верхней панели.
+      3. Чтобы импортировать файл <b>.gold</b> с телефона, нажмите кнопку «Открыть» в верхней панели.
     </div>
   </div>
 </body>
