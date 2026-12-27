@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>GOLD OLD v11.0 — Язык программирования</title>
+<title>GOLD OLD v13.0 — Язык программирования</title>
 <style>
 * {
   box-sizing: border-box;
@@ -22,7 +22,7 @@ body {
 }
 .card {
   width: 100%;
-  max-width: 460px;
+  max-width: 470px;
   background: rgba(20, 20, 20, 0.92);
   border: 1px solid rgba(255, 204, 0, 0.25);
   border-radius: 24px;
@@ -155,7 +155,7 @@ h1 {
   line-height: 1.65;
 }
 .changelog li {
-  margin-bottom: 6px;
+  margin-bottom: 8px;
 }
 .changelog li:last-child {
   margin-bottom: 0;
@@ -210,10 +210,10 @@ h1 {
     <h1>GOLD OLD</h1>
     <div class="badges">
       <span class="badge">Язык программирования</span>
-      <span class="badge badge-ver">Версия 11.0</span>
+      <span class="badge badge-ver">Версия 13.0</span>
     </div>
     <p class="desc">
-      Мобильная среда разработки и интерпретатор языка программирования GOLD OLD. Пиши код, рисуй графику, создавай анимации и игры прямо на Android.
+      Мобильная среда разработки, интерпретатор и 2D-движок на Android. Создавай игры в 60 FPS, рисуй спрайты, настраивай физику и частицы прямо на телефоне.
     </p>
     <div class="info-grid">
       <div class="info-item">
@@ -226,23 +226,24 @@ h1 {
       </div>
     </div>
 
-    <a class="download-btn" href="https://drive.google.com/file/d/16Ty_TCDGA_zhmHZ6LLQLKlOYKGVAtTCD/view?usp=drivesdk" target="_blank" rel="noopener">
+    <a class="download-btn" href="https://drive.google.com/file/d/1HTbHHmQ4KTIUrtnKpFjH_3H2bvMpVioa/view?usp=drivesdk target="_blank" rel="noopener">
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
         <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
         <polyline points="7 10 12 15 17 10"></polyline>
         <line x1="12" y1="15" x2="12" y2="3"></line>
       </svg>
-      Скачать APK (v11.0)
+      Скачать APK (v13.0)
     </a>
 
     <div class="section-box">
-      <div class="section-title">Новые модули в v11.0:</div>
+      <div class="section-title">Что нового в v13.0:</div>
       <ul class="changelog">
-        <li><code>draw</code> — холст: линии, фигуры, текст, кнопки, <code>show</code>, <code>hide</code>, <code>save</code>, <code>waitClick</code></li>
-        <li><code>pixel</code> — пиксельная графика: матричные спрайты <code>draw</code> и <code>emoji</code></li>
-        <li><code>animation</code> — плавная анимация: <code>move</code>, <code>pulse</code>, <code>shake</code>, <code>lerp</code>, <code>easeInOut</code>, <code>wait</code>, <code>raf</code></li>
-        <li><code>sound</code> — встроенный синтезатор: <code>beep</code>, <code>coin</code>, <code>boom</code>, <code>jump</code>, <code>play</code></li>
-        <li><code>crypto</code> — шифрование и хэши: <code>encode</code>, <code>decode</code>, <code>uuid</code>, <code>hash</code></li>
+        <li><b>Сенсорное управление в реальном времени</b>: координаты касания, проверка нажатия и встроенный экранный джойстик без паузы кадра</li>
+        <li><b>Словари (объекты)</b>: хранение данных персонажа или врага в одной переменной <code>{ x: 100, hp: 10 }</code></li>
+        <li><b>Апгрейд <code>pixel</code> и пиксель-редактор</b>: кэширование спрайтов с поворотом, отражением и масштабом, тайловые карты уровней и визуальный редактор матриц в шапке</li>
+        <li><b>Продвинутый <code>animation</code></b>: независимые анимации через <code>tween</code>, игровой цикл 60 FPS и движение по параболе для прыжков</li>
+        <li><b>Новые модули <code>particles</code> и <code>physics</code></b>: взрывы, искры, снег, проверка столкновений хитбоксов, расчёт расстояния и движение к цели</li>
+        <li><b>Умные ошибки и библиотека шаблонов</b>: советы по исправлению ошибок с номером строки и кнопка «Игры» в шапке с готовыми заготовками</li>
       </ul>
     </div>
 
@@ -257,7 +258,7 @@ h1 {
       <strong>Как установить и пользоваться:</strong>
       1. Нажмите жёлтую кнопку выше и скачайте <b>GOLD-OLD.apk</b>.<br>
       2. Разрешите установку из неизвестных источников и установите приложение.<br>
-      3. Чтобы импортировать файл <b>.gold</b> с телефона, нажмите кнопку «Открыть» в верхней панели.
+      3. Откройте вкладку «Игры» в верхней панели, чтобы сразу протестировать шаблоны, или нарисуйте свой спрайт в пиксель-редакторе.
     </div>
   </div>
 </body>
