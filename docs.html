@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Документация — GOLD OLD v14.7</title>
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  min-height: 100vh;
+  background: radial-gradient(circle at top right, #2e2405, #0a0a0a 55%);
+  color: #e8e8e8;
+  padding: 16px;
+  display: flex;
+  justify-content: center;
+}
+.container {
+  width: 100%;
+  max-width: 680px;
+  padding-bottom: 40px;
+}
+.topbar {
+  position: sticky;
+  top: 10px;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  background: rgba(18, 18, 18, 0.92);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 204, 0, 0.3);
+  border-radius: 16px;
+  padding: 10px 14px;
+  margin-bottom: 18px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+}
+.back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: linear-gradient(135deg, #fff000 0%, #ff9900 100%);
+  color: #111111;
+  font-weight: 800;
+  font-size: 13px;
+  padding: 8px 14px;
+  border-radius: 10px;
+  text-decoration: none;
+}
+.top-title {
+  font-weight: 800;
+  font-size: 14px;
+  color: #ffd633;
+}
+.nav-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 18px;
+}
+.nav-pills a {
+  background: rgba(255, 204, 0, 0.08);
+  border: 1px solid rgba(255, 204, 0, 0.25);
+  color: #ffd633;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 6px 11px;
+  border-radius: 999px;
+}
+.nav-pills a:hover {
+  background: rgba(255, 204, 0, 0.2);
+}
+.doc-card {
+  background: rgba(20, 20, 20, 0.92);
+  border: 1px solid rgba(255, 204, 0, 0.2);
+  border-radius: 20px;
+  padding: 20px 18px;
+  margin-bottom: 16px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+}
+h2 {
+  font-size: 19px;
+  font-weight: 800;
+  color: #ffd633;
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(255, 204, 0, 0.15);
+}
+h3 {
+  font-size: 15px;
+  font-weight: 700;
+  color: #fff2a6;
+  margin: 14px 0 6px;
+}
+p {
+  font-size: 14px;
+  line-height: 1.55;
+  color: #cccccc;
+  margin-bottom: 8px;
+}
+ul {
+  list-style: none;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #d0d0d0;
+  margin-bottom: 8px;
+}
+ul li {
+  margin-bottom: 5px;
+  padding-left: 14px;
+  position: relative;
+}
+ul li::before {
+  content: "◆";
+  position: absolute;
+  left: 0;
+  color: #ffcc00;
+  font-size: 10px;
+  top: 2px;
+}
+code {
+  background: rgba(255, 204, 0, 0.12);
+  color: #ffe666;
+  padding: 1px 5px;
+  border-radius: 5px;
+  font-family: "Courier New", monospace;
+  font-size: 13px;
+}
+.code-wrap {
+  position: relative;
+  margin: 10px 0 12px;
+}
+pre {
+  background: #0b0b0e;
+  border: 1px solid rgba(255, 204, 0, 0.22);
+  border-left: 3px solid #ffcc00;
+  border-radius: 12px;
+  padding: 12px;
+  padding-top: 34px;
+  overflow-x: auto;
+  font-family: "Courier New", monospace;
+  font-size: 13px;
+  line-height: 1.45;
+  color: #f2f2f2;
+}
+.copy-btn {
+  position: absolute;
+  top: 6px;
+  right: 8px;
+  background: rgba(255, 204, 0, 0.15);
+  border: 1px solid rgba(255, 204, 0, 0.35);
+  color: #ffd633;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+.copy-btn:active {
+  transform: scale(0.95);
+}
+</style>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <a class="back-btn" href="index.html">← Назад</a>
+      <span class="top-title">GOLD OLD v14.7 — Справочник</span>
+    </div>
+
+    <div class="nav-pills">
+      <a href="#basics">1. Основы</a>
+      <a href="#plek">2. Плеккативные числа</a>
+      <a href="#flow">3. Циклы и функции</a>
+      <a href="#io">4. Вывод и ввод</a>
+      <a href="#draw">5. 2D и Пиксели</a>
+      <a href="#anim">6. Анимация и Физика</a>
+      <a href="#m3d">7. 3D-движок</a>
+      <a href="#utils">8. Звук и Утилиты</a>
+    </div>
+
+    <div class="doc-card" id="basics">
+      <h2>1. Основы и переменные</h2>
+      <p>Комментарии в коде начинаются с символа <code>#</code> до конца строки.</p>
+      <h3>Переменные, массивы и словари</h3>
+      <div class="code-wrap">
+        <button class="copy-btn" onclick="copyCode(this)">Копировать</button>
+<pre>let x = 10
+x = 25
+let name = "GOLD OLD"
+
+let arr = [10, 20, 30]
+arr[1] = 99
+push(arr, 40)
+
+let grid = [[1, 2], [3, 4]]
+grid[0][1] = 8
+
+let player = { x: 100, y: 50, hp: 10 }
+player.hp = player.hp - 3
+print player.hp</pre>
+      </div>
+    </div>
+
+    <div class="doc-card" id="plek">
+      <h2>2. Плеккативные числа (|)</h2>
+      <p>Уникальный числовой тип со знаком <code>|</code>, работающий по трёхзнаковой алгебре (<code>+</code>, <code>-</code>, <code>|</code>).</p>
+      <ul>
+        <li><b>Запись</b>: ставится черта перед числом (<code>|5</code>, <code>|2.5</code>) или используются функции <code>plek(5)</code> и <code>plek_ai(5)</code>.</li>
+        <li><b>Сложение и вычитание</b>: одинаковые знаки считаются обычно (<code>|2 + |3 = |5</code>). Смешение <code>|</code> с обычным числом аннигилирует результат в ноль (<code>|5 + 3 = 0</code>, <code>|5 + (-5) = 0</code>).</li>
+        <li><b>Умножение и деление</b>: <code>(-1) * (-1) = |1</code>, <code>|1 * |1 = -1</code>, <code>(-1) * |1 = 1</code>, <code>|6 / |2 = 3</code>.</li>
+        <li><b>Сравнение</b>: порядок старшинства <code>| &gt; - &gt; + &gt; 0</code>. Любое плеккативное число больше обычного (<code>|1 &gt; 1000</code> вернёт <code>true</code>).</li>
+        <li><b>Проверки</b>: <code>is_plek(x)</code>, <code>is_ai(x)</code>, <code>sign(x)</code>, <code>abs_plek(x)</code>.</li>
+      </ul>
+      <div class="code-wrap">
+        <button class="copy-btn" onclick="copyCode(this)">Копировать</button>
+<pre>let a = |5
+let b = |3
+print a + b
+print |5 + (-5)
+print (-1) * (-1)
+print |3 &gt; 2</pre>
+      </div>
+    </div>
+
+    <div class="doc-card" id="flow">
+      <h2>3. Условия, циклы и функции</h2>
+      <p>Логические операторы: <code>and</code>, <code>or</code>, <code>not</code>. В циклах <code>while</code> и <code>for</code> работают <code>break</code> и <code>continue</code>.</p>
+      <div class="code-wrap">
+        <button class="copy-btn" onclick="copyCode(this)">Копировать</button>
+<pre>let i = 0
+while i &lt; 10 {
+    i = i + 1
+    if i == 3 { continue }
+    if i == 7 { break }
+    print i
+}
+
+fn add(a, b) {
+    return a + b
+}
+print add(5, 7)</pre>
+      </div>
+    </div>
+
+    <div class="doc-card" id="io">
+      <h2>4. Вывод, ввод и базовые функции</h2>
+      <ul>
+        <li><b>Цветной вывод</b>: теги <code>&lt;red&gt;</code>, <code>&lt;green&gt;</code>, <code>&lt;yellow&gt;</code>, <code>&lt;blue&gt;</code>, <code>&lt;cyan&gt;</code>, <code>&lt;magenta&gt;</code>, <code>&lt;bold&gt;</code> или функция <code>color(текст, цвет)</code>.</li>
+        <li><b>Ввод</b>: <code>input("вопрос")</code> — ввод текста; <code>ask("вопрос", ["Да", "Нет"])</code> — кликабельные кнопки в консоли.</li>
+        <li><b>Математика и списки</b>: <code>abs</code>, <code>min</code>, <code>max</code>, <code>sqrt</code>, <code>pow</code>, <code>round</code>, <code>floor</code>, <code>ceil</code>, <code>random()</code>, <code>randint(a, b)</code>, <code>len</code>, <code>str</code>, <code>int</code>, <code>float</code>, <code>split</code>, <code>join</code>, <code>replace</code>, <code>push</code>, <code>pop</code>, <code>range</code>, <code>contains</code>, <code>typeof</code>.</li>
+        <li><b>Типы</b>: <code>is_number</code>, <code>is_string</code>, <code>is_list</code>, <code>is_bool</code>.</li>
+      </ul>
+    </div>
+
+    <div class="doc-card" id="draw">
+      <h2>5. Графика: draw и pixel</h2>
+      <h3>Модуль draw</h3>
+      <ul>
+        <li><b>Экран</b>: <code>draw.show()</code>, <code>draw.hide()</code>, <code>draw.clear()</code>, <code>draw.background(c)</code>, <code>draw.virtual(w, h)</code>, <code>draw.save("img.png")</code>.</li>
+        <li><b>Фигуры</b>: <code>draw.color(c)</code>, <code>draw.width(w)</code>, <code>draw.line</code>, <code>draw.rect</code>, <code>draw.rectFill</code>, <code>draw.circle</code>, <code>draw.circleFill</code>, <code>draw.ellipse</code>, <code>draw.pixel</code>, <code>draw.text(x, y, t)</code>.</li>
+        <li><b>Кнопки и тач</b>: <code>draw.button(x, y, w, h, label, col)</code>, <code>draw.waitClick()</code>, <code>draw.touchX()</code>, <code>draw.touchY()</code>, <code>draw.isPressed()</code>, <code>draw.joystick(x, y)</code>.</li>
+      </ul>
+      <h3>Модуль pixel</h3>
+      <ul>
+        <li><code>pixel.draw(x, y, size, matrix, palette)</code> — рисует спрайт по матрице строк.</li>
+        <li><code>pixel.create(matrix, palette)</code> и <code>pixel.put(id, x, y, scale, flipX, angle)</code> — кэшированный быстрый вывод с поворотом и отражением.</li>
+        <li><code>pixel.map(rows, tileSize, tiles)</code> — отрисовка уровня по карте строк.</li>
+        <li><code>pixel.emoji(x, y, "🚀", size)</code> — вывод эмодзи как спрайта.</li>
+      </ul>
+    </div>
+
+    <div class="doc-card" id="anim">
+      <h2>6. Анимация, частицы и физика</h2>
+      <ul>
+        <li><b>animation</b>: <code>animation.raf(update)</code> (цикл 60 FPS), <code>animation.fps()</code>, <code>animation.tween(from, to, ms)</code>, <code>animation.val(anim)</code>, <code>animation.lerp</code>, <code>animation.easeInOut</code>, <code>animation.move</code>, <code>animation.arc</code>, <code>animation.pulse</code>, <code>animation.shake</code>, <code>animation.wait(ms)</code>.</li>
+        <li><b>particles</b>: <code>particles.burst(x, y, count, col)</code>, <code>particles.snow(true/false)</code>, <code>particles.update()</code>, <code>particles.draw()</code>.</li>
+        <li><b>physics</b>: <code>physics.hit(x1, y1, w1, h1, x2, y2, w2, h2)</code>, <code>physics.dist(x1, y1, x2, y2)</code>, <code>physics.towards(x, y, tx, ty, speed)</code>.</li>
+      </ul>
+    </div>
+
+    <div class="doc-card" id="m3d">
+    <div class="doc-card" id="m3d">
+      <h2>7. 3D-движок: model3d и light</h2>
+      <ul>
+        <li><b>light</b>: <code>light.set(x, y, z, intensity)</code> — установка источника света.</li>
+        <li><b>model3d фигуры</b>: <code>cube</code>, <code>sphere</code>, <code>cylinder</code>, <code>pyramid</code>, <code>triangle</code>.</li>
+        <li><b>model3d сцены</b>: <code>model3d.addBlock(x, y, z, size, color, topColor)</code>, <code>model3d.camera(x, y, z, yaw, pitch, fov)</code>, <code>model3d.render()</code>, <code>model3d.clearScene()</code>, <code>model3d.ambient(val)</code>.</li>
+      </ul>
+      <div class="code-wrap">
+        <button class="copy-btn" onclick="copyCode(this)">Копировать</button>
+<pre>import draw
+import model3d
+import light
+
+draw.show()
+draw.background("#0a0a1a")
+light.set(200, 200, 300, 1.0)
+model3d.cube(100, 0.5, 0.5, 0, 180, 300, 400, "#ffe600")</pre>
+      </div>
+    </div>
+
+    <div class="doc-card" id="utils">
+      <h2>8. Звук, шифрование и утилиты</h2>
+      <ul>
+        <li><b>sound</b>: <code>sound.unlock()</code>, <code>sound.beep(freq, ms)</code>, <code>sound.coin()</code>, <code>sound.play("C4 E4 G4 C5")</code>.</li>
+        <li><b>crypto</b>: <code>crypto.encode(text, key)</code>, <code>crypto.decode(text, key)</code>, <code>crypto.uuid()</code>, <code>crypto.hash(text)</code>.</li>
+        <li><b>Стандартные модули</b>: <code>math</code> (<code>sin</code>, <code>cos</code>, <code>sqrt</code>, <code>floor</code>, <code>pi</code>), <code>random</code> (<code>randint</code>, <code>choice</code>, <code>shuffle</code>), <code>strings</code>, <code>arrays</code>, <code>time</code>, <code>color</code>, <code>json</code>.</li>
+        <li><b>Команды консоли IDE</b>: <code>/run</code>, <code>/clear</code>, <code>/help</code>, <code>/files</code>, <code>/save</code>, <code>/export</code>, <code>/games</code>, <code>/sprite</code>, <code>/3d</code>, <code>/3danim</code>, <code>/goodto</code>.</li>
+      </ul>
+    </div>
+  </div>
+
+<script>
+function copyCode(btn) {
+  var pre = btn.parentElement.querySelector("pre");
+  var text = pre.textContent;
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(function() {
+      btn.textContent = "Готово!";
+      setTimeout(function() { btn.textContent = "Копировать"; }, 1500);
+    });
+  } else {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    document.body.appendChild(ta);
+    ta.select();
+    document.execCommand("copy");
+    document.body.removeChild(ta);
+    btn.textContent = "Готово!";
+    setTimeout(function() { btn.textContent = "Копировать"; }, 1500);
+  }
+}
+</script>
+</body>
+</html>
