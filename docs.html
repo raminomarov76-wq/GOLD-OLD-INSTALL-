@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Документация — GOLD OLD v14.7</title>
+<title>Документация — GOLD OLD v14.12</title>
 <style>
 * {
   box-sizing: border-box;
@@ -174,18 +174,19 @@ pre {
   <div class="container">
     <div class="topbar">
       <a class="back-btn" href="index.html">← Назад</a>
-      <span class="top-title">GOLD OLD v14.7 — Справочник</span>
+      <span class="top-title">GOLD OLD v14.12 — Справочник</span>
     </div>
 
     <div class="nav-pills">
       <a href="#basics">1. Основы</a>
       <a href="#plek">2. Плеккативные числа</a>
-      <a href="#flow">3. Циклы и функции</a>
-      <a href="#io">4. Вывод и ввод</a>
-      <a href="#draw">5. 2D и Пиксели</a>
-      <a href="#anim">6. Анимация и Физика</a>
-      <a href="#m3d">7. 3D-движок</a>
-      <a href="#utils">8. Звук и Утилиты</a>
+      <a href="#matter">3. Материя и Гэмы</a>
+      <a href="#flow">4. Циклы и функции</a>
+      <a href="#io">5. Вывод и ввод</a>
+      <a href="#draw">6. 2D и Пиксели</a>
+      <a href="#anim">7. Анимация и Физика</a>
+      <a href="#m3d">8. 3D-движок</a>
+      <a href="#utils">9. Звук и Утилиты</a>
     </div>
 
     <div class="doc-card" id="basics">
@@ -232,8 +233,30 @@ print |3 &gt; 2</pre>
       </div>
     </div>
 
+    <div class="doc-card" id="matter">
+      <h2>3. Световая материя, Ультра-гэм и Сверхновая</h2>
+      <p>Специальные режимы памяти и типов в GOLD OLD v14.12 с аннотациями переменных и функций:</p>
+      <ul>
+        <li><b>Световая материя (<code>&lt;&gt;</code>)</b>: изолированное значение, которое нельзя смешивать с обычными числами без преобразования. Если переменную не использовать 3 строки подряд, она затухает в обычную RAM.</li>
+        <li><b>Ультра-гэм (<code>&lt;*&gt;</code>)</b>: режим чистых вычислений. Внутри <code>&lt;*&gt; fn</code> запрещены ввод/вывод (<code>print</code>, <code>input</code>), циклы <code>while</code>/<code>for</code> и вложенные вызовы.</li>
+        <li><b>Сверхновая (<code>&lt;&lt;*&gt;&gt;</code>)</b>: одноразовое значение — при первом чтении оно аннигилирует, а перезаписать переменную нельзя.</li>
+      </ul>
+      <div class="code-wrap">
+        <button class="copy-btn" onclick="copyCode(this)">Копировать</button>
+<pre>let light_a: &lt;&gt;i32 = 12
+let ua: &lt;*&gt;i32 = &lt;*&gt;light_a
+
+&lt;*&gt; fn f(x: &lt;*&gt;i32) -&gt; &lt;*&gt;i32 {
+    let b: &lt;&lt;*&gt;&gt;i32 = &lt;&lt;*&gt;&gt;(x * 2)
+    return b + 10
+}
+
+print str(f(ua))</pre>
+      </div>
+    </div>
+
     <div class="doc-card" id="flow">
-      <h2>3. Условия, циклы и функции</h2>
+      <h2>4. Условия, циклы и функции</h2>
       <p>Логические операторы: <code>and</code>, <code>or</code>, <code>not</code>. В циклах <code>while</code> и <code>for</code> работают <code>break</code> и <code>continue</code>.</p>
       <div class="code-wrap">
         <button class="copy-btn" onclick="copyCode(this)">Копировать</button>
@@ -253,7 +276,7 @@ print add(5, 7)</pre>
     </div>
 
     <div class="doc-card" id="io">
-      <h2>4. Вывод, ввод и базовые функции</h2>
+      <h2>5. Вывод, ввод и базовые функции</h2>
       <ul>
         <li><b>Цветной вывод</b>: теги <code>&lt;red&gt;</code>, <code>&lt;green&gt;</code>, <code>&lt;yellow&gt;</code>, <code>&lt;blue&gt;</code>, <code>&lt;cyan&gt;</code>, <code>&lt;magenta&gt;</code>, <code>&lt;bold&gt;</code> или функция <code>color(текст, цвет)</code>.</li>
         <li><b>Ввод</b>: <code>input("вопрос")</code> — ввод текста; <code>ask("вопрос", ["Да", "Нет"])</code> — кликабельные кнопки в консоли.</li>
@@ -261,9 +284,8 @@ print add(5, 7)</pre>
         <li><b>Типы</b>: <code>is_number</code>, <code>is_string</code>, <code>is_list</code>, <code>is_bool</code>.</li>
       </ul>
     </div>
-
     <div class="doc-card" id="draw">
-      <h2>5. Графика: draw и pixel</h2>
+      <h2>6. Графика: draw и pixel</h2>
       <h3>Модуль draw</h3>
       <ul>
         <li><b>Экран</b>: <code>draw.show()</code>, <code>draw.hide()</code>, <code>draw.clear()</code>, <code>draw.background(c)</code>, <code>draw.virtual(w, h)</code>, <code>draw.save("img.png")</code>.</li>
@@ -273,14 +295,14 @@ print add(5, 7)</pre>
       <h3>Модуль pixel</h3>
       <ul>
         <li><code>pixel.draw(x, y, size, matrix, palette)</code> — рисует спрайт по матрице строк.</li>
-        <li><code>pixel.create(matrix, palette)</code> и <code>pixel.put(id, x, y, scale, flipX, angle)</code> — кэшированный быстрый вывод с поворотом и отражением.</li>
+        <li><code>pixel.create(matrix, palette)</code> и <code>pixel.put(id, x, y, scale, flipX, angle)</code> — кэшированный быстрый вывод с поворотом и отражением (16-цветный редактор доступен по кнопке «Спрайт»).</li>
         <li><code>pixel.map(rows, tileSize, tiles)</code> — отрисовка уровня по карте строк.</li>
         <li><code>pixel.emoji(x, y, "🚀", size)</code> — вывод эмодзи как спрайта.</li>
       </ul>
     </div>
 
     <div class="doc-card" id="anim">
-      <h2>6. Анимация, частицы и физика</h2>
+      <h2>7. Анимация, частицы и физика</h2>
       <ul>
         <li><b>animation</b>: <code>animation.raf(update)</code> (цикл 60 FPS), <code>animation.fps()</code>, <code>animation.tween(from, to, ms)</code>, <code>animation.val(anim)</code>, <code>animation.lerp</code>, <code>animation.easeInOut</code>, <code>animation.move</code>, <code>animation.arc</code>, <code>animation.pulse</code>, <code>animation.shake</code>, <code>animation.wait(ms)</code>.</li>
         <li><b>particles</b>: <code>particles.burst(x, y, count, col)</code>, <code>particles.snow(true/false)</code>, <code>particles.update()</code>, <code>particles.draw()</code>.</li>
@@ -289,8 +311,7 @@ print add(5, 7)</pre>
     </div>
 
     <div class="doc-card" id="m3d">
-    <div class="doc-card" id="m3d">
-      <h2>7. 3D-движок: model3d и light</h2>
+      <h2>8. 3D-движок: model3d и light</h2>
       <ul>
         <li><b>light</b>: <code>light.set(x, y, z, intensity)</code> — установка источника света.</li>
         <li><b>model3d фигуры</b>: <code>cube</code>, <code>sphere</code>, <code>cylinder</code>, <code>pyramid</code>, <code>triangle</code>.</li>
@@ -310,7 +331,7 @@ model3d.cube(100, 0.5, 0.5, 0, 180, 300, 400, "#ffe600")</pre>
     </div>
 
     <div class="doc-card" id="utils">
-      <h2>8. Звук, шифрование и утилиты</h2>
+      <h2>9. Звук, шифрование и утилиты</h2>
       <ul>
         <li><b>sound</b>: <code>sound.unlock()</code>, <code>sound.beep(freq, ms)</code>, <code>sound.coin()</code>, <code>sound.play("C4 E4 G4 C5")</code>.</li>
         <li><b>crypto</b>: <code>crypto.encode(text, key)</code>, <code>crypto.decode(text, key)</code>, <code>crypto.uuid()</code>, <code>crypto.hash(text)</code>.</li>
